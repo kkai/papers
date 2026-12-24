@@ -19,8 +19,13 @@ w = Writer()
 
 header = """---
 title: "Publications"
+description: "Publications by Kai Kunze on wearable computing, augmented humans and human-computer interaction, with PDFs, BibTeX and audio summaries."
 date: 2020-04-16T12:07:18+09:00
----"""
+---
+
+**I use AI to make the audio summaries of my papers.** The newer ones are read by an AI copy of my voice, from scripts written with AI and checked against the paper. They are also a podcast, [Read Me a Paper](/podcast/). The older ones were made with Google NotebookLM. A summary can contain mistakes, so please rely on the paper itself.
+
+"""
 
 f.write(header)
 

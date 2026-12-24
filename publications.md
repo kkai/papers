@@ -1,7 +1,12 @@
 ---
 title: "Publications"
+description: "Publications by Kai Kunze on wearable computing, augmented humans and human-computer interaction, with PDFs, BibTeX and audio summaries."
 date: 2020-04-16T12:07:18+09:00
----***
+---
+
+**I use AI to make the audio summaries of my papers.** The newer ones are read by an AI copy of my voice, from scripts written with AI and checked against the paper. They are also a podcast, [Read Me a Paper](/podcast/). The older ones were made with Google NotebookLM. A summary can contain mistakes, so please rely on the paper itself.
+
+***
 [_Human–Computer Co-Regulation: A Review of Biofeedback for Meditative Practice_](/papers/pdf/liu2026human.pdf). Liu, Mengxi and Peng, Danyang and Bian, Sizhen and Ray, Lala Shakti Swarup and Cheng, Yajun and Zhou, Bo and Yuan, Siyu and Chen, Kanyu and Kunze, Kai and Minamizawa, Kouta and Lukowicz, Paul. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies. 2026. [Bibtex](/papers/bib/liu2026human.bib). 
 
 ***
