@@ -39,7 +39,7 @@ for key, value in bib_sorted:
     if bib_data.entries[key].type == 'article':
         print(key)
 
-    if bib_data.entries[key].type == 'inproceedings':
+    if bib_data.entries[key].type in ('inproceedings', 'phdthesis', 'book', 'misc'):
         print(key)
         if(os.path.isfile(pdf_fname)):
             #print(value.fields['title'])
@@ -54,7 +54,7 @@ for key, value in bib_sorted:
             authors += str(i) + " and "
         f.write(authors[0:-5])
         f.write('. ')
-        f.write(value.fields['booktitle']+'. ')
+        f.write(next(value.fields[x] for x in ('booktitle', 'school', 'note', 'publisher') if x in value.fields)+'. ')
         f.write(value.fields['year']+'. ')
         f.write('[Bibtex](/papers/bib/'+key+'.bib). ')
         if(os.path.isfile(audio_fname)):

@@ -7,6 +7,15 @@ date: 2020-04-16T12:07:18+09:00
 **I use AI to make the audio summaries of my papers.** The newer ones are read by an AI copy of my voice, from scripts written with AI and checked against the paper. They are also a podcast, [Read Me a Paper](/podcast/). The older ones were made with Google NotebookLM. A summary can contain mistakes, so please rely on the paper itself.
 
 ***
+[_JSL-DC: A Word-Level Japanese Sign Language Dataset with Linguist-Derived Descriptions for Distinguishing Confusable Signs_](/papers/pdf/takaki2026jsl.pdf). Takaki, Ken and Ando, Asuka and Suzuki, Misa and Yano, Uiko and Tsujimoto, Masaya and Neubauer, Bill and Gupta, Ananay Vikram and Shao, Rose and Hoppe, Matthias and Shahryar, Sahir and Mason, Celeste and Kunze, Kai and Oseki, Yohei and Kawahara, Yoshihiro and Starner, Thad. arXiv preprint arXiv:2608.18412. 2026. [Bibtex](/papers/bib/takaki2026jsl.bib). 
+
+***
+_Validating Hand-To-Nose Gestures for Smartglasses Across Everyday Scenarios and Social Contexts_. Lee, Juyoung and Lee, Injung and Yeo, Hui-Shyong and Starner, Thad and Kunze, Kai and Woo, Woontack. Proceedings of the ACM on Human-Computer Interaction. 2026. [Bibtex](/papers/bib/lee2026validating.bib). 
+
+***
+_Assessing the impact of a point-of-care AI-based conversational documentation assistant: design and evaluation of a socio-technical system in long-term care_. Hussein, Abdullah Zaki and Schulz, Dominik and Abdelazim Elgarba, Ahmed Ashraf and Kunze, Kai and Wulf, Volker and Unbehaun, David. i-com. 2026. [Bibtex](/papers/bib/hussein2026assessing.bib). 
+
+***
 [_Human–Computer Co-Regulation: A Review of Biofeedback for Meditative Practice_](/papers/pdf/liu2026human.pdf). Liu, Mengxi and Peng, Danyang and Bian, Sizhen and Ray, Lala Shakti Swarup and Cheng, Yajun and Zhou, Bo and Yuan, Siyu and Chen, Kanyu and Kunze, Kai and Minamizawa, Kouta and Lukowicz, Paul. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies. 2026. [Bibtex](/papers/bib/liu2026human.bib). 
 
 ***
@@ -190,7 +199,7 @@ date: 2020-04-16T12:07:18+09:00
 [_GazeSync: Eye Movement Transfer Using an Optical Eye Tracker and Monochrome Liquid Crystal Displays_](/papers/pdf/zhang2022gazesync.pdf). Zhang, Qing and Huang, Yifei and Chernyshov, George and Li, Juling and Pai, Yun Suen and Kunze, Kai. 27th International Conference on Intelligent User Interfaces. 2022. [Bibtex](/papers/bib/zhang2022gazesync.bib).  [Mp3 summary](/audio/mp3s/zhang2022gazesync.mp3). 
 
 ***
-_Experience Visual Impairment via Optical See-through Smart Glasses_. Zhang, Qing and Wang, Xiongqi and Starner, Thad and Huang, Yifei and Chernyshov, George and Barbareschi, Giulia and Pai, Yun Suen and Huang, Jing and Yamaoka, Junichi and Ward, Jamie and Kunze, Kai. Adjunct Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology. 2022. [Bibtex](/papers/bib/zhang2022experience.bib). 
+[_Experience Visual Impairment via Optical See-through Smart Glasses_](/papers/pdf/zhang2022experience.pdf). Zhang, Qing and Wang, Xiongqi and Starner, Thad and Huang, Yifei and Chernyshov, George and Barbareschi, Giulia and Pai, Yun Suen and Huang, Jing and Yamaoka, Junichi and Ward, Jamie and Kunze, Kai. Adjunct Proceedings of the 35th Annual ACM Symposium on User Interface Software and Technology. 2022. [Bibtex](/papers/bib/zhang2022experience.bib). 
 
 ***
 [_Towards Underwater Augmented Reality Interfaces to Improve the Navigation Experience_](/papers/pdf/szyszka2022towards.pdf). Szyszka, Ewa Anna and Kunze, Kai. Augmented Humans 2022. 2022. [Bibtex](/papers/bib/szyszka2022towards.bib).  [Mp3 summary](/audio/mp3s/szyszka2022towards.mp3). 
@@ -361,6 +370,9 @@ _Frisson Waves: Sharing Frisson to Create Collective Empathetic Experiences for 
 [_Multiplex Vision: Understanding Information Transfer and F-Formation With Extended 2-Way FOV_](/papers/pdf/armstrong2020multiplex.pdf). Armstrong, Mark and Tsuchiya, Keitaro and Liang, Feng and Kunze, Kai and Pai, Yun Suen. 26th ACM Symposium on Virtual Reality Software and Technology. 2020. [Bibtex](/papers/bib/armstrong2020multiplex.bib).  [Mp3 summary](/audio/mp3s/armstrong2020multiplex.mp3). 
 
 ***
+[_Electrodermal activity sensing using smart eyewear_](/papers/pdf/zheng2019electrodermal.pdf). Zheng, Dingding and Chernyshov, George and Kunze, Kai. Adjunct Proceedings of the 2019 ACM International Joint Conference on Pervasive and Ubiquitous Computing and Proceedings of the 2019 ACM International Symposium on Wearable Computers. 2019. [Bibtex](/papers/bib/zheng2019electrodermal.bib). 
+
+***
 [_Experimental Supplements from Mobile Tools for Cognitive Introspection Towards Cognitive Augmentation_](/papers/pdf/augereau2019experimental.pdf). Augereau, Olivier and Kunze, Kai and Kise, Koichi. GetMobile: Mobile Computing and Communications. 2019. [Bibtex](/papers/bib/augereau2019experimental.bib). 
 
 ***
@@ -422,6 +434,12 @@ _Frisson Waves: Sharing Frisson to Create Collective Empathetic Experiences for 
 
 ***
 [_Accelerating Skill Acquisition of Two-Handed Drumming using Pneumatic Artificial Muscles_](/papers/pdf/goto2020accelerating.pdf). Goto, Takashi and Das, Swagata and Wolf, Katrin and Lopes, Pedro and Kurita, Yuichi and Kunze, Kai. Augmented Humans 2020. 2020. [Bibtex](/papers/bib/goto2020accelerating.bib).  [Mp3 summary](/audio/mp3s/goto2020accelerating.mp3). 
+
+***
+[_VRTe do: the way of the virtual hand_](/papers/pdf/wennrich2018vrte.pdf). Wennrich, Kevin and Tag, Benjamin and Kunze, Kai. Proceedings of the 24th ACM Symposium on Virtual Reality Software and Technology. 2018. [Bibtex](/papers/bib/wennrich2018vrte.bib). 
+
+***
+[_AURA: Urban Personal Projection to Initiate the Communication_](/papers/pdf/okada2018aura.pdf). Okada, Miyo and Lugaresi, Laura and Zheng, Dingding and Peiris, Roshan and Wolf, Katrin and Norlin, Cristian and Anneroth, Mikael and Kunze, Kai and Inakage, Masa. Proceedings of the 2018 ACM International Conference on Interactive Surfaces and Spaces. 2018. [Bibtex](/papers/bib/okada2018aura.bib). 
 
 ***
 [_Virtual gaze: exploring use of gaze as rich interaction method with virtual agent in interactive virtual reality content_](/papers/pdf/kevin2018virtual.pdf). Kevin, Stevanus and Pai, Yun Suen and Kunze, Kai. Proceedings of the 24th ACM Symposium on Virtual Reality Software and Technology. 2018. [Bibtex](/papers/bib/kevin2018virtual.bib). 
@@ -496,13 +514,19 @@ _Frisson Waves: Sharing Frisson to Create Collective Empathetic Experiences for 
 [_Bubble jumper: enhancing the traditional japanese sport sumo with physical augmentation_](/papers/pdf/ando2018bubble.pdf). Ando, Ryoichi and Ando, Akihiro and Kunze, Kai and Minamizawa, Kouta. Proceedings of the First Superhuman Sports Design Challenge: First International Symposium on Amplifying Capabilities and Competing in Mixed Realities. 2018. [Bibtex](/papers/bib/ando2018bubble.bib).  [Mp3 summary](/audio/mp3s/ando2018bubble.mp3). 
 
 ***
+[_atmoSphere: mindfulness over haptic-audio cross modal correspondence_](/papers/pdf/tag2017atmosphere.pdf). Tag, Benjamin and Goto, Takuya and Minamizawa, Kouta and Mannschreck, Ryan and Fushimi, Haruna and Kunze, Kai. Proceedings of the 2017 ACM International Joint Conference on Pervasive and Ubiquitous Computing and Proceedings of the 2017 ACM International Symposium on Wearable Computers. 2017. [Bibtex](/papers/bib/tag2017atmosphere.bib). 
+
+***
+_Augmented Narrative: Assisting the Reader with Sound_. Sanchez Perez, Susana and Okude, Naohito and Kunze, Kai. Assistive Augmentation. 2017. [Bibtex](/papers/bib/sanchez2017augmented.bib). 
+
+***
 [_Itchy Nose: Discreet Gesture Interaction using EOG Sensors in Smart Eyewear_](/papers/pdf/lee2017itchy.pdf). Lee, Juyoung and Yeo, Hui-Shyong and Dhuliawala, Murtaza and Akano, Jedidiah and Shimizu, Junichi and Starner, Thad and Quigley, Aaron and Woo, Woontack and Kunze, Kai. Proceedings of the 2017 ACM International Symposium on Wearable Computers. 2017. [Bibtex](/papers/bib/lee2017itchy.bib). 
 
 ***
 [_Nene: An Interactive Pet Device_](/papers/pdf/julsaksrisakul2017nene.pdf). Julsaksrisakul, Pafan and Chernyshov, George and Nakatani, Masashi and Tag, Benjamin and Kunze, Kai. Proceedings of the 2017 ACM International Joint Conference on Pervasive and Ubiquitous Computing and Proceedings of the 2017 ACM International Symposium on Wearable Computers. 2017. [Bibtex](/papers/bib/julsaksrisakul2017nene.bib). 
 
 ***
-_Preface of the Section Focused on Superhuman Technology_. Inami, Masahiko and Kajimoto, Hiroyuki and Kunze, Kai and Nanayakkara, Suranga and Seigneur, Jean-Marc and Shinohara, Minoru. Advanced Robotics. 2017. [Bibtex](/papers/bib/inami2017preface.bib). 
+[_Preface of the Section Focused on Superhuman Technology_](/papers/pdf/inami2017preface.pdf). Inami, Masahiko and Kajimoto, Hiroyuki and Kunze, Kai and Nanayakkara, Suranga and Seigneur, Jean-Marc and Shinohara, Minoru. Advanced Robotics. 2017. [Bibtex](/papers/bib/inami2017preface.bib). 
 
 ***
 [_WAHM -- 4th workshop on ubiquitous technologies to augment the human mind: sharing experiences_](/papers/pdf/clinch2017wahm.pdf). Clinch, Sarah and Dingler, Tilman and Kunze, Kai and ElAgroudy, Passant and Terada, Tsutomu. Proceedings of the 2017 ACM International Joint Conference on Pervasive and Ubiquitous Computing and Proceedings of the 2017 ACM International Symposium on Wearable Computers. 2017. [Bibtex](/papers/bib/clinch2017wahm.bib). 
@@ -646,6 +670,24 @@ _Is It in Your Eyes? Explorations in Using Gaze Cues for Remote Collaboration_. 
 [_Run with me: designing storytelling tools for runners_](/papers/pdf/alohali2016run.pdf). Alohali, Albara and Kunze, Kai and Earle, Robert. Proceedings of the 2016 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct. 2016. [Bibtex](/papers/bib/alohali2016run.bib).  [Mp3 summary](/audio/mp3s/alohali2016run.mp3). 
 
 ***
+[_The eye as the window of the language ability: Estimation of English skills by analyzing eye movement while reading documents_](/papers/pdf/yoshimura2015eye.pdf). Yoshimura, Kazuyo and Kise, Koichi and Kunze, Kai. 2015 13th International Conference on Document Analysis and Recognition (ICDAR). 2015. [Bibtex](/papers/bib/yoshimura2015eye.bib). 
+
+***
+[_AffectiveWear: towards recognizing affect in real life_](/papers/pdf/masai2015affectivewear.pdf). Masai, Katsutoshi and Sugiura, Yuta and Suzuki, Katsuhiro and Shimamura, Sho and Kunze, Kai and Ogata, Masa and Inami, Masahiko and Sugimoto, Maki. Adjunct Proceedings of the 2015 ACM International Joint Conference on Pervasive and Ubiquitous Computing and Proceedings of the 2015 ACM International Symposium on Wearable Computers. 2015. [Bibtex](/papers/bib/masai2015affectivewear.bib). 
+
+***
+[_Towards performance feedback through tactile displays to improve learning archery_](/papers/pdf/gu2015towards.pdf). Gu, Heng and Kunze, Kai and Takatani, Masashi and Minamizawa, Kouta. Adjunct Proceedings of the 2015 ACM International Joint Conference on Pervasive and Ubiquitous Computing and Proceedings of the 2015 ACM International Symposium on Wearable Computers. 2015. [Bibtex](/papers/bib/gu2015towards.bib). 
+
+***
+[_An augmented e-reader for multimodal literacy_](/papers/pdf/gu2015augmented.pdf). Gu, Heng and Sanchez, Susana and Kunze, Kai and Inami, Masahiko. Adjunct Proceedings of the 2015 ACM International Joint Conference on Pervasive and Ubiquitous Computing and Proceedings of the 2015 ACM International Symposium on Wearable Computers. 2015. [Bibtex](/papers/bib/gu2015augmented.bib). 
+
+***
+[_Nekoze! Monitoring and Detecting Head Posture while Working with Laptop and Mobile Phone_](/papers/pdf/kunze2015nekoze.pdf). Kunze, Kai and Tanaka, Katsuma and Ishimaru, Shoya and Kise, Koichi and Inami, Masahiko. Proceedings of the 9th International Conference on Pervasive Computing Technologies for Healthcare. 2015. [Bibtex](/papers/bib/kunze2015nekoze.bib). 
+
+***
+[_Recent Advances and Challenges in Ubiquitous Sensing_](/papers/pdf/sigg2015recent.pdf). Sigg, Stephan and Kunze, Kai and Fu, Xiaoming. arXiv preprint arXiv:1503.04973. 2015. [Bibtex](/papers/bib/sigg2015recent.bib). 
+
+***
 [_The Augmented Narrative: Toward Estimating Reader Engagement_](/papers/pdf/kunze2015augmented.pdf). Kunze, Kai and Sanchez, Susana and Dingler, Tilman and Augereau, Olivier and Kise, Koichi and Inami, Masahiko and Terada, Tsutomu. Proceedings of the 6th Augmented Human International Conference. 2015. [Bibtex](/papers/bib/kunze2015augmented.bib). 
 
 ***
@@ -685,6 +727,15 @@ _Is It in Your Eyes? Explorations in Using Gaze Cues for Remote Collaboration_. 
 [_Making Regular Eyeglasses Smart_](/papers/pdf/amft2015making.pdf). Amft, Oliver and Wahl, Florian and Ishimaru, Shoya and Kunze, Kai. Pervasive Computing, IEEE. 2015. [Bibtex](/papers/bib/amft2015making.bib).  [Mp3 summary](/audio/mp3s/amft2015making.mp3). 
 
 ***
+[_Shiny: an activity logging platform for Google Glass_](/papers/pdf/weppner2014shiny.pdf). Weppner, Jens and Poxrucker, Andreas and Lukowicz, Paul and Ishimaru, Shoya and Kunze, Kai and Kise, Koichi. Proceedings of the 2014 ACM International Joint Conference on Pervasive and Ubiquitous Computing: Adjunct Publication. 2014. [Bibtex](/papers/bib/weppner2014shiny.bib). 
+
+***
+[_Towards Mobile Sensor-Aware Crowdsourcing: Architecture, Opportunities and Challenges_](/papers/pdf/he2014towards.pdf). He, Jiyin and Kunze, Kai and Lofi, Christoph and Madria, Sanjay K. and Sigg, Stephan. Database Systems for Advanced Applications. 2014. [Bibtex](/papers/bib/he2014towards.bib). 
+
+***
+_Real-life Activity Recognition: Focus on Recognizing Reading Activities_. Kunze, Kai. Camera-Based Document Analysis and Recognition. 2014. [Bibtex](/papers/bib/kunze2014reallife.bib). 
+
+***
 [_Memory Specs-An Annotation System on Google Glass using Document Image Retrieval_](/papers/pdf/tanaka2014memory.pdf). Tanaka, Katsuma and Kunze, Kai and Iwata, Motoi and Kise, Koichi. Proceedings of UbiComp'14 Adjunct. 2014. [Bibtex](/papers/bib/tanaka2014memory.bib).  [Mp3 summary](/audio/mp3s/tanaka2014memory.mp3). 
 
 ***
@@ -713,6 +764,15 @@ _Is It in Your Eyes? Explorations in Using Gaze Cues for Remote Collaboration_. 
 
 ***
 [_On the Tip of my Tongue - A Non-Invasive Pressure-Based Tongue Interface_](/papers/pdf/cheng2014tip.pdf). Cheng, Jingyuan and Okoso, Ayano and Kunze, Kai and Henze, Niels and Schmidt, Albrecht and Lukowicz, Paul and Kise, Koichi. Proceedings of the 5th Augmented Human International Conference. 2014. [Bibtex](/papers/bib/cheng2014tip.bib).  [Mp3 summary](/audio/mp3s/cheng2014tip.mp3). 
+
+***
+_Where Are You Looking At? Feature-Based Eye Tracking on Unmodified Tablets_. Ishimaru, Shoya and Kunze, Kai and Utsumi, Yuzuko and Iwamura, Masakazu and Kise, Koichi. 2013 2nd IAPR Asian Conference on Pattern Recognition. 2013. [Bibtex](/papers/bib/ishimaru2013where.bib). 
+
+***
+[_Share Me: A Digital Annotation Sharing Service for Paper Documents with Multiple Clients Support_](/papers/pdf/tanaka2013share.pdf). Tanaka, Kazuma and Iwata, Motoi and Kunze, Kai and Iwamura, Masakazu and Kise, Koichi. 2013 2nd IAPR Asian Conference on Pattern Recognition. 2013. [Bibtex](/papers/bib/tanaka2013share.bib). 
+
+***
+[_Tracking how we read: activity recognition for cognitive tasks_](/papers/pdf/kunze2013tracking.pdf). Kunze, Kai. XRDS: Crossroads, The ACM Magazine for Students. 2013. [Bibtex](/papers/bib/kunze2013tracking.bib). 
 
 ***
 [_Who are you?: A wearable face recognition system to support human memory_](/papers/pdf/utsumi2013you.pdf). Utsumi, Yuzuko and Kato, Yuya and Kunze, Kai and Iwamura, Masakazu and Kise, Koichi. Proceedings of the 4th Augmented Human International Conference. 2013. [Bibtex](/papers/bib/utsumi2013you.bib).  [Mp3 summary](/audio/mp3s/utsumi2013you.mp3). 
@@ -751,13 +811,19 @@ _Is It in Your Eyes? Explorations in Using Gaze Cues for Remote Collaboration_. 
 [_Towards Dynamically Configurable Context Recognition Systems_](/papers/pdf/kunze2012towards.pdf). Kunze, Kai and Bannach, David. Workshops at the Twenty-Sixth AAAI Conference on Artificial Intelligence. 2012. [Bibtex](/papers/bib/kunze2012towards.bib).  [Mp3 summary](/audio/mp3s/kunze2012towards.mp3). 
 
 ***
-_Human Activity Recognition in Smart Environments (Dagstuhl Seminar 12492)._. Crowley, James L and Kunze, Kai S and Lukowicz, Paul and Schmidt, Albrecht and Crowley, James L and Kunze, Kai and Lukowicz, Paul and Schmidt, Albrecht. Dagstuhl Reports. 2012. [Bibtex](/papers/bib/crowley2012human.bib). 
+[_Human Activity Recognition in Smart Environments (Dagstuhl Seminar 12492)._](/papers/pdf/crowley2012human.pdf). Crowley, James L and Kunze, Kai S and Lukowicz, Paul and Schmidt, Albrecht and Crowley, James L and Kunze, Kai and Lukowicz, Paul and Schmidt, Albrecht. Dagstuhl Reports. 2012. [Bibtex](/papers/bib/crowley2012human.bib). 
 
 ***
 [_The OPPORTUNITY Framework and Data Processing Ecosystem for Opportunistic Activity and Context Recognition_](/papers/pdf/kurz2011opportunity.pdf). Kurz, Marc and H{\"o}lzl, Gerold and Ferscha, Alois and Calatroni, Alberto and Roggen, Daniel and Tr{\"o}ster, Gerhard and Sagha, Hesam and Chavarriaga, Ricardo and Mill{\'a}n, Jos{\'e} del R. and Bannach, David and Kunze, Kai and Lukowicz, Paul. International Journal of Sensors, Wireless Communications and Control, Special Issue on Autonomic and Opportunistic Communications. 2011. [Bibtex](/papers/bib/kurz2011opportunity.bib).  [Mp3 summary](/audio/mp3s/kurz2011opportunity.mp3). 
 
 ***
+[_Compensating for On-Body Placement Effects in Activity Recognition_](/papers/pdf/kunze2011compensating.pdf). Kunze, Kai. Ph. D. Dissertation, University Passau. 2011. [Bibtex](/papers/bib/kunze2011compensating.bib). 
+
+***
 _Does on-body location of a GPS receiver matter?_. Vaitl, Christian and Kunze, Kai and Lukowicz, Paul. Body Sensor Networks (BSN), 2010 International Conference on. 2010. [Bibtex](/papers/bib/vaitl2010does.bib). 
+
+***
+[_Proceedings of the 5th European conference on Smart sensing and context_](/papers/pdf/lukowicz2010proceedings.pdf). Lukowicz, Paul and Kunze, Kai and Kortuem, Gerd. Springer-Verlag. 2010. [Bibtex](/papers/bib/lukowicz2010proceedings.bib). 
 
 ***
 [_Can magnetic field sensors replace gyroscopes in wearable sensing applications?_](/papers/pdf/kunze2010can.pdf). Kunze, Kai and Bahle, Gernot and Lukowicz, Paul and Partridge, Kurt. Wearable Computers (ISWC), 2010 International Symposium on. 2010. [Bibtex](/papers/bib/kunze2010can.bib).  [Mp3 summary](/audio/mp3s/kunze2010can.mp3). 
@@ -773,6 +839,9 @@ _Does on-body location of a GPS receiver matter?_. Vaitl, Christian and Kunze, K
 
 ***
 [_OPPORTUNITY: Towards opportunistic activity and context recognition systems_](/papers/pdf/roggen2009opportunity.pdf). Roggen, Daniel and Forster, Kilian and Calatroni, Alberto and Holleczek, Thomas and Fang, Yu and Troster, Gerhard and Ferscha, Alois and Holzmann, Clemens and Riener, Andreas and Lukowicz, Paul and Pirkl, Gerald and Bannach, David and Kunze, Kai and Chavarriaga, Ricardo and Millan, Jose del R.. World of Wireless, Mobile and Multimedia Networks \& Workshops, 2009. WoWMoM 2009. IEEE International Symposium on a. 2009. [Bibtex](/papers/bib/roggen2009opportunity.bib).  [Mp3 summary](/audio/mp3s/roggen2009opportunity.mp3). 
+
+***
+[_DETERMINING USER COMPASS ORIENTATION FROM A PORTABLE DEVICE_](/papers/pdf/partridge2009determining.pdf). Partridge, Kurt E and Kunze, Kai and Chu, Maurice K. US Patent App. 12/553,839. 2009. [Bibtex](/papers/bib/partridge2009determining.bib). 
 
 ***
 [_Which way am I facing: Inferring horizontal device orientation from an accelerometer signal_](/papers/pdf/kunze2009way.pdf). Kunze, Kai and Lukowicz, Paul and Partridge, Kurt and Begole, Bo. Wearable Computers, 2009. ISWC'09. International Symposium on. 2009. [Bibtex](/papers/bib/kunze2009way.bib).  [Mp3 summary](/audio/mp3s/kunze2009way.mp3). 
