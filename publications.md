@@ -49,7 +49,7 @@ date: 2020-04-16T12:07:18+09:00
 [_Embodied Responses to Posthuman Performance: A Mixed-Methods Study of Physiological and Emotional Audience Reactions_](/papers/pdf/kunze2026sonic.pdf). Kunze, Kai and Xu, Mingyang and Peng, Danyang and Ogasawara de Oliveira, Lucas and Shao, Rose and Meng, Xiaru and Hoppe, Matthias and Barbareschi, Giulia. Proceedings of the Augmented Humans International Conference 2026. 2026. [Bibtex](/papers/bib/kunze2026sonic.bib). 
 
 ***
-[_Cuddle-fish: Exploring a soft floating robot with flapping wings for physical interactions_](/papers/pdf/xu2025cuddle.pdf). Xu, Mingyang and Shao, Jiayi and Ju, Yulan and Shen, Ximing and Gao, Qingyuan and Chen, Weijen and Zhang, Qing and Pai, Yun Suen and Barbareschi, Giulia and Hoppe, Matthias and Minamizawa, Kouta and Kunze, Kai. Proceedings of the Augmented Humans International Conference 2025. 2025. [Bibtex](/papers/bib/xu2025cuddle.bib). 
+[_Cuddle-fish: Exploring a soft floating robot with flapping wings for physical interactions_](/papers/pdf/xu2025cuddle.pdf). Xu, Mingyang and Shao, Jiayi and Ju, Yulan and Shen, Ximing and Gao, Qingyuan and Chen, Weijen and Zhang, Qing and Pai, Yun Suen and Barbareschi, Giulia and Hoppe, Matthias and Minamizawa, Kouta and Kunze, Kai. Proceedings of the Augmented Humans International Conference 2025. 2025. [Bibtex](/papers/bib/xu2025cuddle.bib).  [Mp3 summary](/audio/mp3s/xu2025cuddle.mp3). 
 
 ***
 [_Pro's Eyes: A Wearable System for Synchronous and Asynchronous Observational Pattern Learning_](/papers/pdf/zhang2025pro.pdf). Zhang, Qing and Huang, Jing and Itoh, Yuta and Starner, Thad and Kunze, Kai and Rekimoto, Jun. Proceedings of the SIGGRAPH Asia 2025 Emerging Technologies. 2025. [Bibtex](/papers/bib/zhang2025pro.bib). 
