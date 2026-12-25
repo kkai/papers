@@ -84,7 +84,9 @@
    "doi": "10.1145/3821707",
    "url": "https://doi.org/10.1145/3821707",
    "pdf": "https://kaikunze.de/papers/pdf/lee2026validating.pdf",
-   "bibtex": "https://kaikunze.de/papers/bib/lee2026validating.bib"
+   "bibtex": "https://kaikunze.de/papers/bib/lee2026validating.bib",
+   "audio_summary": "https://kaikunze.de/audio/mp3s/lee2026validating.mp3",
+   "episode": "https://kaikunze.de/podcast/can-you-control-smart-glasses-by-rubbing-your-nose/"
   },
   {
    "id": "takaki2026jsl",
@@ -249,7 +251,9 @@
    "doi": "10.1145/3772318.3790965",
    "url": "https://doi.org/10.1145/3772318.3790965",
    "pdf": "https://kaikunze.de/papers/pdf/chen2026sensing.pdf",
-   "bibtex": "https://kaikunze.de/papers/bib/chen2026sensing.bib"
+   "bibtex": "https://kaikunze.de/papers/bib/chen2026sensing.bib",
+   "audio_summary": "https://kaikunze.de/audio/mp3s/chen2026sensing.mp3",
+   "episode": "https://kaikunze.de/podcast/can-you-learn-to-sing-by-watching-your-throat-muscles/"
   },
   {
    "id": "lan2026towards",
@@ -291,7 +295,9 @@
    "doi": "10.1145/3795011.3795035",
    "url": "https://doi.org/10.1145/3795011.3795035",
    "pdf": "https://kaikunze.de/papers/pdf/zhang2026opticalaging.pdf",
-   "bibtex": "https://kaikunze.de/papers/bib/zhang2026opticalaging.bib"
+   "bibtex": "https://kaikunze.de/papers/bib/zhang2026opticalaging.bib",
+   "audio_summary": "https://kaikunze.de/audio/mp3s/zhang2026opticalaging.mp3",
+   "episode": "https://kaikunze.de/podcast/what-does-it-feel-like-to-need-reading-glasses/"
   },
   {
    "id": "nanayakkara2026inbody",
@@ -541,7 +547,9 @@
    "doi": "10.1145/3715071.3750418",
    "url": "https://doi.org/10.1145/3715071.3750418",
    "pdf": "https://kaikunze.de/papers/pdf/zhang2025beyond.pdf",
-   "bibtex": "https://kaikunze.de/papers/bib/zhang2025beyond.bib"
+   "bibtex": "https://kaikunze.de/papers/bib/zhang2025beyond.bib",
+   "audio_summary": "https://kaikunze.de/audio/mp3s/zhang2025beyond.mp3",
+   "episode": "https://kaikunze.de/podcast/can-smart-glasses-show-you-the-way-without-arrows/"
   },
   {
    "id": "lee2025closedloop",
@@ -605,7 +613,9 @@
    "doi": "10.1145/3743049.3743054",
    "url": "https://doi.org/10.1145/3743049.3743054",
    "pdf": "https://kaikunze.de/papers/pdf/kikuchi2025mindspace.pdf",
-   "bibtex": "https://kaikunze.de/papers/bib/kikuchi2025mindspace.bib"
+   "bibtex": "https://kaikunze.de/papers/bib/kikuchi2025mindspace.bib",
+   "audio_summary": "https://kaikunze.de/audio/mp3s/kikuchi2025mindspace.mp3",
+   "episode": "https://kaikunze.de/podcast/can-a-breathing-device-make-your-break-more-relaxing/"
   },
   {
    "id": "xu2025spread",
@@ -692,7 +702,8 @@
    "url": "https://doi.org/10.1145/3715669.3723110",
    "pdf": "https://kaikunze.de/papers/pdf/hansen2025bodypursuits.pdf",
    "bibtex": "https://kaikunze.de/papers/bib/hansen2025bodypursuits.bib",
-   "audio_summary": "https://kaikunze.de/audio/mp3s/hansen2025bodypursuits.mp3"
+   "audio_summary": "https://kaikunze.de/audio/mp3s/hansen2025bodypursuits.mp3",
+   "episode": "https://kaikunze.de/podcast/can-you-control-a-gadget-by-watching-your-own-thumb/"
   },
   {
    "id": "meng2025placebo",
@@ -740,6 +751,7 @@
    "pdf": "https://kaikunze.de/papers/pdf/barbareschi2025sticking.pdf",
    "bibtex": "https://kaikunze.de/papers/bib/barbareschi2025sticking.bib",
    "audio_summary": "https://kaikunze.de/audio/mp3s/barbareschi2025sticking.mp3",
+   "episode": "https://kaikunze.de/podcast/is-it-too-late-to-learn-electronics-at-seventy/",
    "video": "https://youtu.be/6pUz7MRLShU"
   },
   {
@@ -2246,6 +2258,7 @@
    "pdf": "https://kaikunze.de/papers/pdf/sugawa2021boiling.pdf",
    "bibtex": "https://kaikunze.de/papers/bib/sugawa2021boiling.bib",
    "audio_summary": "https://kaikunze.de/audio/mp3s/sugawa2021boiling.mp3",
+   "episode": "https://kaikunze.de/podcast/can-an-audiences-heartbeat-change-a-dance-show/",
    "video": "https://youtu.be/yhpbghXP60U"
   },
   {
@@ -2757,7 +2770,9 @@
    "doi": "10.1145/3338286.3340129",
    "url": "https://doi.org/10.1145/3338286.3340129",
    "pdf": "https://kaikunze.de/papers/pdf/ragozin2019private.pdf",
-   "bibtex": "https://kaikunze.de/papers/bib/ragozin2019private.bib"
+   "bibtex": "https://kaikunze.de/papers/bib/ragozin2019private.bib",
+   "audio_summary": "https://kaikunze.de/audio/mp3s/ragozin2019private.mp3",
+   "episode": "https://kaikunze.de/podcast/how-do-you-stop-people-reading-over-your-shoulder/"
   },
   {
    "id": "tsuchiya2019watch",
@@ -3001,6 +3016,7 @@
    "pdf": "https://kaikunze.de/papers/pdf/tag2019continuous.pdf",
    "bibtex": "https://kaikunze.de/papers/bib/tag2019continuous.bib",
    "audio_summary": "https://kaikunze.de/audio/mp3s/tag2019continuous.mp3",
+   "episode": "https://kaikunze.de/podcast/can-your-glasses-tell-when-youre-tired/",
    "video": "https://youtu.be/voCfHN7psEU"
   },
   {
@@ -3611,7 +3627,8 @@
    "url": "https://doi.org/10.1145/3152832.3152864",
    "pdf": "https://kaikunze.de/papers/pdf/pai2017armswing.pdf",
    "bibtex": "https://kaikunze.de/papers/bib/pai2017armswing.bib",
-   "audio_summary": "https://kaikunze.de/audio/mp3s/pai2017armswing.mp3"
+   "audio_summary": "https://kaikunze.de/audio/mp3s/pai2017armswing.mp3",
+   "episode": "https://kaikunze.de/podcast/can-you-walk-through-virtual-reality-with-just-your-arms/"
   },
   {
    "id": "sanchez2017augmented",
@@ -5993,7 +6010,8 @@
    "url": "https://doi.org/10.1007/11426646_25",
    "pdf": "https://kaikunze.de/papers/pdf/kunze2005recognizing.pdf",
    "bibtex": "https://kaikunze.de/papers/bib/kunze2005recognizing.bib",
-   "audio_summary": "https://kaikunze.de/audio/mp3s/kunze2005recognizing.mp3"
+   "audio_summary": "https://kaikunze.de/audio/mp3s/kunze2005recognizing.mp3",
+   "episode": "https://kaikunze.de/podcast/can-a-motion-sensor-tell-where-on-your-body-it-is/"
   },
   {
    "id": "westrelin2004studying",

@@ -30,7 +30,7 @@ Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technolog
 <a id="lee2026validating"></a>**[Validating Hand-To-Nose Gestures for Smartglasses Across Everyday Scenarios and Social Contexts](/papers/pdf/lee2026validating.pdf)**\
 Juyoung Lee, Injung Lee, Hui-Shyong Yeo, Thad Starner, Kai Kunze, Woontack Woo\
 Proceedings of the ACM on Human-Computer Interaction, pp. 1–27. 2026.\
-[doi.org/10.1145/3821707](https://doi.org/10.1145/3821707) | [PDF](/papers/pdf/lee2026validating.pdf) | [BibTeX](/papers/bib/lee2026validating.bib)
+[doi.org/10.1145/3821707](https://doi.org/10.1145/3821707) | [PDF](/papers/pdf/lee2026validating.pdf) | [BibTeX](/papers/bib/lee2026validating.bib) | [Podcast episode and transcript](/podcast/can-you-control-smart-glasses-by-rubbing-your-nose/)
 
 <a id="takaki2026jsl"></a>**[JSL-DC: A Word-Level Japanese Sign Language Dataset with Linguist-Derived Descriptions for Distinguishing Confusable Signs](/papers/pdf/takaki2026jsl.pdf)**\
 Ken Takaki, Asuka Ando, Misa Suzuki, Uiko Yano, Masaya Tsujimoto, Bill Neubauer, Ananay Vikram Gupta, Rose Shao, Matthias Hoppe, Sahir Shahryar, Celeste Mason, Kai Kunze, Yohei Oseki, Yoshihiro Kawahara, Thad Starner\
@@ -65,7 +65,7 @@ Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factor
 <a id="chen2026sensing"></a>**[Sensing Your Vocals: Exploring the Activity of Vocal Cord Muscles for Pitch Assessment Using Electromyography and Ultrasonography](/papers/pdf/chen2026sensing.pdf)**\
 Kanyu Chen, Rebecca Panskus, Erwin Wu, Yichen Peng, Daichi Saito, Emiko Kamiyama, Ruiteng Li, Chen-Chieh Liao, Karola Marky, Kato Akira, Hideki Koike, Kai Kunze\
 Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems, pp. 1–20. 2026.\
-[doi.org/10.1145/3772318.3790965](https://doi.org/10.1145/3772318.3790965) | [PDF](/papers/pdf/chen2026sensing.pdf) | [BibTeX](/papers/bib/chen2026sensing.bib)
+[doi.org/10.1145/3772318.3790965](https://doi.org/10.1145/3772318.3790965) | [PDF](/papers/pdf/chen2026sensing.pdf) | [BibTeX](/papers/bib/chen2026sensing.bib) | [Podcast episode and transcript](/podcast/can-you-learn-to-sing-by-watching-your-throat-muscles/)
 
 <a id="lan2026towards"></a>**[Towards EMG-Driven Pseudo-Haptic Feedback for VR Surgical Training](/papers/pdf/lan2026towards.pdf)**\
 Wei Lan, Danyang Peng, Zicheng Xia, Tobias Langlotz, Stefanie Zollmann, Kai Kunze\
@@ -75,7 +75,7 @@ Wei Lan, Danyang Peng, Zicheng Xia, Tobias Langlotz, Stefanie Zollmann, Kai Kunz
 <a id="zhang2026opticalaging"></a>**[OpticalAging: Real-time Presbyopia Simulation for Inclusive Design via Tunable Lenses](/papers/pdf/zhang2026opticalaging.pdf)**\
 Qing Zhang, Zixiong Su, Yoshihito Kondoh, Kazunori Asada, Thad Starner, Kai Kunze, Yuta Itoh, Jun Rekimoto\
 Proceedings of the Augmented Humans International Conference 2026, pp. 101–114. 2026.\
-[doi.org/10.1145/3795011.3795035](https://doi.org/10.1145/3795011.3795035) | [PDF](/papers/pdf/zhang2026opticalaging.pdf) | [BibTeX](/papers/bib/zhang2026opticalaging.bib)
+[doi.org/10.1145/3795011.3795035](https://doi.org/10.1145/3795011.3795035) | [PDF](/papers/pdf/zhang2026opticalaging.pdf) | [BibTeX](/papers/bib/zhang2026opticalaging.bib) | [Podcast episode and transcript](/podcast/what-does-it-feel-like-to-need-reading-glasses/)
 
 <a id="nanayakkara2026inbody"></a>**[Inbody Interactions](/papers/pdf/nanayakkara2026inbody.pdf)**\
 Suranga Nanayakkara, Masahiko Inami, Kai Kunze, Elizabeth Churchill, Kanyu Chen, Danyang Peng, Prasanth Sasikumar, Yize Wei, Mia Huong Nguyen\
@@ -137,7 +137,7 @@ Companion of the 2025 ACM International Joint Conference on Pervasive and Ubiqui
 <a id="zhang2025beyond"></a>**[Beyond Symbols: Motion Perception Cues Enhance Dual-Task Performance with Wearable Directional Guidance](/papers/pdf/zhang2025beyond.pdf)**\
 Qing Zhang, Junyu Chen, Yifei Huang, Jing Huang, Thad Starner, Kai Kunze, Jun Rekimoto\
 Proceedings of the 2025 ACM International Symposium on Wearable Computers, pp. 22–29. 2025.\
-[doi.org/10.1145/3715071.3750418](https://doi.org/10.1145/3715071.3750418) | [PDF](/papers/pdf/zhang2025beyond.pdf) | [BibTeX](/papers/bib/zhang2025beyond.bib)
+[doi.org/10.1145/3715071.3750418](https://doi.org/10.1145/3715071.3750418) | [PDF](/papers/pdf/zhang2025beyond.pdf) | [BibTeX](/papers/bib/zhang2025beyond.bib) | [Podcast episode and transcript](/podcast/can-smart-glasses-show-you-the-way-without-arrows/)
 
 <a id="lee2025closedloop"></a>**[Closed-Loop Rhythmic Haptic Biofeedback via Smartwatch for Relaxation and Sleep Onset](/papers/pdf/lee2025closedloop.pdf)**\
 Jueun Lee, Dennis Moschina, Supraja Ramesh, Tobias Röddiger, Kai Kunze, Michael Beigl\
@@ -152,7 +152,7 @@ Adjunct Proceedings of the 27th International Conference on Mobile Human-Compute
 <a id="kikuchi2025mindspace"></a>**[MindSpace: Improving Relaxation Break and Performance Using a Device Exterting Tactile Sensation of Life-like Breathing Movement with Squeeze-like Deep Touch Pressure on Users' Upper Chest Area](/papers/pdf/kikuchi2025mindspace.pdf)**\
 Misaki Kikuchi, Kanyu Chen, Rebecca Panskus, Dunya Chen, Keiko Okawa, Kai Kunze\
 Proceedings of the Mensch und Computer 2025, pp. 255–269. 2025.\
-[doi.org/10.1145/3743049.3743054](https://doi.org/10.1145/3743049.3743054) | [PDF](/papers/pdf/kikuchi2025mindspace.pdf) | [BibTeX](/papers/bib/kikuchi2025mindspace.bib)
+[doi.org/10.1145/3743049.3743054](https://doi.org/10.1145/3743049.3743054) | [PDF](/papers/pdf/kikuchi2025mindspace.pdf) | [BibTeX](/papers/bib/kikuchi2025mindspace.bib) | [Podcast episode and transcript](/podcast/can-a-breathing-device-make-your-break-more-relaxing/)
 
 <a id="xu2025spread"></a>**[Spread Your Wings: Demonstrating a Soft Floating Robotic Avatar with Flapping Wings for Novel Physical Interactions](/papers/pdf/xu2025spread.pdf)**\
 Mingyang Xu, Yulan Ju, Qing Zhang, Christopher Changmok Kim, Qingyuan Gao, Yun Suen Pai, Giulia Barbareschi, Matthias Hoppe, Kai Kunze, Kouta Minamizawa\
@@ -172,7 +172,7 @@ Proceedings of the 2025 Symposium on Eye Tracking Research and Applications, pp.
 <a id="hansen2025bodypursuits"></a>**[BodyPursuits: Exploring Smooth Pursuit Gaze Interaction Based on Body Motion Targets](/papers/pdf/hansen2025bodypursuits.pdf)**\
 Anja Hansen, Sarah Makarem, Kai Kunze, Yexu Zhou, Michael Thomas Knierim, Christopher Clarke, Hans Gellersen, Michael Beigl, Tobias Röddiger\
 Proceedings of the 2025 Symposium on Eye Tracking Research and Applications, pp. 1–8. 2025.\
-[doi.org/10.1145/3715669.3723110](https://doi.org/10.1145/3715669.3723110) | [PDF](/papers/pdf/hansen2025bodypursuits.pdf) | [BibTeX](/papers/bib/hansen2025bodypursuits.bib) | [Audio summary (MP3)](/audio/mp3s/hansen2025bodypursuits.mp3)
+[doi.org/10.1145/3715669.3723110](https://doi.org/10.1145/3715669.3723110) | [PDF](/papers/pdf/hansen2025bodypursuits.pdf) | [BibTeX](/papers/bib/hansen2025bodypursuits.bib) | [Podcast episode and transcript](/podcast/can-you-control-a-gadget-by-watching-your-own-thumb/)
 
 <a id="meng2025placebo"></a>**[A Placebo Concert: The Placebo Effect for Visualization of Physiological Audience Data during Experience Recreation in Virtual Reality](/papers/pdf/meng2025placebo.pdf)**\
 Xiaru Meng, Yulan Ju, Christopher Changmok Kim, Yan He, Giulia Barbareschi, Kouta Minamizawa, Kai Kunze, Matthias Hoppe\
@@ -182,7 +182,7 @@ Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems, pp
 <a id="barbareschi2025sticking"></a>**[Sticking With Electronics for Crafting Practices: An Inclusive Approach to Promote Making Literacy Among Older Adults](/papers/pdf/barbareschi2025sticking.pdf)**\
 Giulia Barbareschi, Chihiro Sato, Seray Senyer, Michael Pan Junpeng, Jianrui Zhao, Dunya Chen, Kirsten Ellis, Kai Kunze\
 Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems, pp. 1–18. 2025.\
-[doi.org/10.1145/3706598.3714234](https://doi.org/10.1145/3706598.3714234) | [PDF](/papers/pdf/barbareschi2025sticking.pdf) | [BibTeX](/papers/bib/barbareschi2025sticking.bib) | [Audio summary (MP3)](/audio/mp3s/barbareschi2025sticking.mp3) | [Video](https://youtu.be/6pUz7MRLShU)
+[doi.org/10.1145/3706598.3714234](https://doi.org/10.1145/3706598.3714234) | [PDF](/papers/pdf/barbareschi2025sticking.pdf) | [BibTeX](/papers/bib/barbareschi2025sticking.bib) | [Podcast episode and transcript](/podcast/is-it-too-late-to-learn-electronics-at-seventy/) | [Video](https://youtu.be/6pUz7MRLShU)
 
 <a id="xu2025cuddle"></a>**[Cuddle-fish: Exploring a soft floating robot with flapping wings for physical interactions](/papers/pdf/xu2025cuddle.pdf)**\
 Mingyang Xu, Jiayi Shao, Yulan Ju, Ximing Shen, Qingyuan Gao, Weijen Chen, Qing Zhang, Yun Suen Pai, Giulia Barbareschi, Matthias Hoppe, Kouta Minamizawa, Kai Kunze\
@@ -530,7 +530,7 @@ Augmented Humans Conference 2021, pp. 301–303. 2021.\
 <a id="sugawa2021boiling"></a>**[Boiling Mind: Amplifying the Audience-Performer Connection through Sonification and Visualization of Heart and Electrodermal Activities](/papers/pdf/sugawa2021boiling.pdf)**\
 Moe Sugawa, Taichi Furukawa, George Chernyshov, Danny Hynds, Jiawen Han, Marcelo Padovani, Dingding Zheng, Karola Marky, Kai Kunze, Kouta Minamizawa\
 Proceedings of the Fifteenth International Conference on Tangible, Embedded, and Embodied Interaction, pp. 1–10. 2021.\
-[doi.org/10.1145/3430524.3440653](https://doi.org/10.1145/3430524.3440653) | [PDF](/papers/pdf/sugawa2021boiling.pdf) | [BibTeX](/papers/bib/sugawa2021boiling.bib) | [Audio summary (MP3)](/audio/mp3s/sugawa2021boiling.mp3) | [Video](https://youtu.be/yhpbghXP60U)
+[doi.org/10.1145/3430524.3440653](https://doi.org/10.1145/3430524.3440653) | [PDF](/papers/pdf/sugawa2021boiling.pdf) | [BibTeX](/papers/bib/sugawa2021boiling.bib) | [Podcast episode and transcript](/podcast/can-an-audiences-heartbeat-change-a-dance-show/) | [Video](https://youtu.be/yhpbghXP60U)
 
 ## 2020 {#2020}
 
@@ -654,7 +654,7 @@ Feng Liang, Stevanus Kevin, Kai Kunze, Yun Suen Pai\
 <a id="ragozin2019private"></a>**[Private Reader: Using Eye Tracking to Improve Reading Privacy in Public Spaces](/papers/pdf/ragozin2019private.pdf)**\
 Kirill Ragozin, Yun Suen Pai, Olivier Augereau, Koichi Kise, Jochen Kerdels, Kai Kunze\
 Proceedings of the 21st International Conference on Human-Computer Interaction with Mobile Devices and Services, pp. 1–6. 2019.\
-[doi.org/10.1145/3338286.3340129](https://doi.org/10.1145/3338286.3340129) | [PDF](/papers/pdf/ragozin2019private.pdf) | [BibTeX](/papers/bib/ragozin2019private.bib)
+[doi.org/10.1145/3338286.3340129](https://doi.org/10.1145/3338286.3340129) | [PDF](/papers/pdf/ragozin2019private.pdf) | [BibTeX](/papers/bib/ragozin2019private.bib) | [Podcast episode and transcript](/podcast/how-do-you-stop-people-reading-over-your-shoulder/)
 
 <a id="tsuchiya2019watch"></a>**[Watch Spaces: A Spatial User Interface for Smart Watches](/papers/pdf/tsuchiya2019watch.pdf)**\
 Keitaro Tsuchiya, Kaiyuan Lin, Takuro Nakao, Kai Kunze\
@@ -719,7 +719,7 @@ Virtual Reality, pp. 119–131. 2019.\
 <a id="tag2019continuous"></a>**[Continuous alertness assessments: Using EOG glasses to unobtrusively monitor fatigue levels In-The-Wild](/papers/pdf/tag2019continuous.pdf)**\
 Benjamin Tag, Andrew W Vargo, Aman Gupta, George Chernyshov, Kai Kunze, Tilman Dingler\
 Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems, pp. 1–12. 2019.\
-[doi.org/10.1145/3290605.3300694](https://doi.org/10.1145/3290605.3300694) | [PDF](/papers/pdf/tag2019continuous.pdf) | [BibTeX](/papers/bib/tag2019continuous.bib) | [Audio summary (MP3)](/audio/mp3s/tag2019continuous.mp3) | [Video](https://youtu.be/voCfHN7psEU)
+[doi.org/10.1145/3290605.3300694](https://doi.org/10.1145/3290605.3300694) | [PDF](/papers/pdf/tag2019continuous.pdf) | [BibTeX](/papers/bib/tag2019continuous.bib) | [Podcast episode and transcript](/podcast/can-your-glasses-tell-when-youre-tired/) | [Video](https://youtu.be/voCfHN7psEU)
 
 <a id="peiris2019iswc"></a>**[ISWC 2018: Towards Smarter Wearable Technologies That Blend With Our Bodies](/papers/pdf/peiris2019iswc.pdf)**\
 Roshan Peiris, Thad Starner, Michael Beigl, Kai Kunze\
@@ -883,7 +883,7 @@ ACM Transactions on Interactive Intelligent Systems (TiiS), pp. 1–23. 2017.\
 <a id="pai2017armswing"></a>**[Armswing: using arm swings for accessible and immersive navigation in AR/VR spaces](/papers/pdf/pai2017armswing.pdf)**\
 Yun Suen Pai, Kai Kunze\
 Proceedings of the 16th International Conference on Mobile and Ubiquitous Multimedia, pp. 189–198. 2017.\
-[doi.org/10.1145/3152832.3152864](https://doi.org/10.1145/3152832.3152864) | [PDF](/papers/pdf/pai2017armswing.pdf) | [BibTeX](/papers/bib/pai2017armswing.bib) | [Audio summary (MP3)](/audio/mp3s/pai2017armswing.mp3)
+[doi.org/10.1145/3152832.3152864](https://doi.org/10.1145/3152832.3152864) | [PDF](/papers/pdf/pai2017armswing.pdf) | [BibTeX](/papers/bib/pai2017armswing.bib) | [Podcast episode and transcript](/podcast/can-you-walk-through-virtual-reality-with-just-your-arms/)
 
 <a id="sanchez2017augmented"></a>**Augmented Narrative: Assisting the Reader with Sound**\
 Susana Sanchez Perez, Naohito Okude, Kai Kunze\
@@ -1517,7 +1517,7 @@ Architecture of Computing Systems-ARCS 2006, pp. 99–113. 2006.\
 <a id="kunze2005recognizing"></a>**[Where am i: Recognizing on-body positions of wearable sensors](/papers/pdf/kunze2005recognizing.pdf)**\
 Kai Kunze, Paul Lukowicz, Holger Junker, Gerhard Tröster\
 Location-and Context-Awareness, pp. 257–268. 2005.\
-[doi.org/10.1007/11426646\_25](https://doi.org/10.1007/11426646_25) | [PDF](/papers/pdf/kunze2005recognizing.pdf) | [BibTeX](/papers/bib/kunze2005recognizing.bib) | [Audio summary (MP3)](/audio/mp3s/kunze2005recognizing.mp3)
+[doi.org/10.1007/11426646\_25](https://doi.org/10.1007/11426646_25) | [PDF](/papers/pdf/kunze2005recognizing.pdf) | [BibTeX](/papers/bib/kunze2005recognizing.bib) | [Podcast episode and transcript](/podcast/can-a-motion-sensor-tell-where-on-your-body-it-is/)
 
 ## 2004 {#2004}
 
