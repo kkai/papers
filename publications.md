@@ -10,10 +10,10 @@ date: 2020-04-16T12:07:18+09:00
 [_JSL-DC: A Word-Level Japanese Sign Language Dataset with Linguist-Derived Descriptions for Distinguishing Confusable Signs_](/papers/pdf/takaki2026jsl.pdf). Takaki, Ken and Ando, Asuka and Suzuki, Misa and Yano, Uiko and Tsujimoto, Masaya and Neubauer, Bill and Gupta, Ananay Vikram and Shao, Rose and Hoppe, Matthias and Shahryar, Sahir and Mason, Celeste and Kunze, Kai and Oseki, Yohei and Kawahara, Yoshihiro and Starner, Thad. arXiv preprint arXiv:2608.18412. 2026. [Bibtex](/papers/bib/takaki2026jsl.bib). 
 
 ***
-_Validating Hand-To-Nose Gestures for Smartglasses Across Everyday Scenarios and Social Contexts_. Lee, Juyoung and Lee, Injung and Yeo, Hui-Shyong and Starner, Thad and Kunze, Kai and Woo, Woontack. Proceedings of the ACM on Human-Computer Interaction. 2026. [Bibtex](/papers/bib/lee2026validating.bib). 
+[_Validating Hand-To-Nose Gestures for Smartglasses Across Everyday Scenarios and Social Contexts_](/papers/pdf/lee2026validating.pdf). Lee, Juyoung and Lee, Injung and Yeo, Hui-Shyong and Starner, Thad and Kunze, Kai and Woo, Woontack. Proceedings of the ACM on Human-Computer Interaction. 2026. [Bibtex](/papers/bib/lee2026validating.bib). 
 
 ***
-_Assessing the impact of a point-of-care AI-based conversational documentation assistant: design and evaluation of a socio-technical system in long-term care_. Hussein, Abdullah Zaki and Schulz, Dominik and Abdelazim Elgarba, Ahmed Ashraf and Kunze, Kai and Wulf, Volker and Unbehaun, David. i-com. 2026. [Bibtex](/papers/bib/hussein2026assessing.bib). 
+[_Assessing the impact of a point-of-care AI-based conversational documentation assistant: design and evaluation of a socio-technical system in long-term care_](/papers/pdf/hussein2026assessing.pdf). Hussein, Abdullah Zaki and Schulz, Dominik and Abdelazim Elgarba, Ahmed Ashraf and Kunze, Kai and Wulf, Volker and Unbehaun, David. i-com. 2026. [Bibtex](/papers/bib/hussein2026assessing.bib). 
 
 ***
 [_Human–Computer Co-Regulation: A Review of Biofeedback for Meditative Practice_](/papers/pdf/liu2026human.pdf). Liu, Mengxi and Peng, Danyang and Bian, Sizhen and Ray, Lala Shakti Swarup and Cheng, Yajun and Zhou, Bo and Yuan, Siyu and Chen, Kanyu and Kunze, Kai and Minamizawa, Kouta and Lukowicz, Paul. Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies. 2026. [Bibtex](/papers/bib/liu2026human.bib). 
