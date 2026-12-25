@@ -1212,7 +1212,7 @@ Proceedings of the 33rd Annual ACM Conference Extended Abstracts on Human Factor
 <a id="ishimaru2015smart"></a>**[Smart Eyewear for Interaction and Activity Recognition](/papers/pdf/ishimaru2015smart.pdf)**\
 Shoya Ishimaru, Kai Kunze, Katsuma Tanaka, Yuji Uema, Koichi Kise, Masahiko Inami\
 Proceedings of the 33rd Annual ACM Conference Extended Abstracts on Human Factors in Computing Systems, pp. 307–310. 2015.\
-[doi.org/10.1145/2702613.2725449](https://doi.org/10.1145/2702613.2725449) | [PDF](/papers/pdf/ishimaru2015smart.pdf) | [BibTeX](/papers/bib/ishimaru2015smart.bib) | [Audio summary (MP3)](/audio/mp3s/ishimaru2015smart.mp3)
+[doi.org/10.1145/2702613.2725449](https://doi.org/10.1145/2702613.2725449) | [PDF](/papers/pdf/ishimaru2015smart.pdf) | [BibTeX](/papers/bib/ishimaru2015smart.bib) | [Audio summary (MP3)](/audio/mp3s/ishimaru2015smart.mp3) | [Video](https://youtu.be/5arCtcSqE7c)
 
 <a id="kunze2015augmented"></a>**[The Augmented Narrative: Toward Estimating Reader Engagement](/papers/pdf/kunze2015augmented.pdf)**\
 Kai Kunze, Susana Sanchez, Tilman Dingler, Olivier Augereau, Koichi Kise, Masahiko Inami, Tsutomu Terada\
